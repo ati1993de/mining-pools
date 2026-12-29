@@ -1856,5 +1856,19 @@
     "addresses": [],
     "tags": ["2Miners"],
     "link": "https://2miners.com"
+  },
+  {
+    "id": 174,
+    "name": "MiningHashPool",
+    "addresses": [],
+    "tags": ["/MiningHashPool.com/"],
+    "link": "https://mininghashpool.com"
+  },
+  {
+    "id": 175,
+    "name": "VargaMesh SOLO",
+    "addresses": [],
+    "tags": ["/VargaMesh-MergedSolo/"],
+    "link": "https://mergedsolo.vargamesh.com"
   }
 ]
