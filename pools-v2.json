@@ -1857,5 +1857,15 @@
     "addresses": [],
     "tags": ["2Miners"],
     "link": "https://2miners.com"
+  },
+  {
+    "id": 175,
+    "name": "MiningHashPool",
+    "addresses": [],
+    "tags": [
+      "/MiningHashPool\\.com/(?![A-Za-z0-9_-]+/Together/)",
+      "/MiningHashPool\\.com/BTC/Together/"
+    ],
+    "link": "https://mininghashpool.com/"
   }
 ]
